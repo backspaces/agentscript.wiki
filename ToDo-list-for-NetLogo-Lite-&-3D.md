@@ -1,0 +1,28 @@
+- NL-Lite: asap, roughly AS0->AS2; 2D canvas, D3, Three Ortho all fine
+  Currently using Three Ortho, but could easily change to canvas2d or D3
+    + 2D Mouse: select patch, turtle, link; drag turtles.
+    + Plots
+    - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
+    - UI/Control Parameters (dat.gui-like OK)
+    - Order Parameters: model output; parameter sweeps; raster/vector data
+    - 2D Labels: Separate text layer(s)?
+    - Documentation
+    - Lots more models
+- 3D: update core for "enough" 3D. Roughly this 3 step plan.
+      See: https://ccl.northwestern.edu/netlogo/docs/3d.html
+    - Step 1: Simple Z
+        - x,y,z; World.js: min/maxZ, numZ, depth, etc
+        - direction is still simply theta, the angle in the xy plane
+        - World.isOnWorld(x,y) includes z
+        - turtle.handleEdge includes z
+        - include z: setxy, moveTo, handleEdge, distance, a few more
+        - add: inSphere, inBox/Cube
+    - Step 2: Ad Phi and the rest of Z relating to phi
+        - include phi along with theta .. angle relative to xy plane
+        - 'towards' includes phi; also ahead, aheadAnRight/left etc, etc.
+    - Step 3: Convert Views/Apps: incorporate turtle's phi in views/apps.
+        - Add phi to model Turtles View
+        - 3D Mouse picking
+        - 3D Labels
+        - 3D Drawing layer
+    (- Step 4 maybe .. add "roll"? This likely not needed in core)
