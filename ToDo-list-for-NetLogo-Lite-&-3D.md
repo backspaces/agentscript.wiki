@@ -1,7 +1,7 @@
 - NL-Lite: asap, roughly AS0->AS2. 2D canvas, D3, Three Ortho all fine would be fine for 2D.
   Currently using Three Ortho, but could easily change to canvas2d or D3.
     - \+ 2D Mouse: select patch, turtle, link; drag turtles.
-    - \+ Plots: 
+    - \+ Plots: NL style dynamic time-line/histograms.
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
     - UI/Control Parameters (dat.gui-like OK)
     - Order Parameters: model output; parameter sweeps; raster/vector data
