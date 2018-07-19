@@ -26,4 +26,13 @@
         - 3D Mouse picking
         - 3D Labels
         - 3D Drawing layer
-    (- Step 4 maybe .. add "roll"? This likely not needed in core)
+    - Step 4 (maybe .. add "roll"? This likely not needed in core)
+
+### Wed Jul 18 2018
+- Goesinta approaches:
+  - Defaults Object as Class Static. Two use cases
+    - Ctor uses Model.defaults() as initial values, setup can change them.
+    - Ctor takes another object which defaults to the Model.defaults(), user can modify.
+      - Note that both are use in AS. <br/>
+        Class Patch, Turtle, Link use the first, the current ctor world object does the second
+  - Could revamp initialization with a single options object with everything in it. Not sure I like.
