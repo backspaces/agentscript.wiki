@@ -4,6 +4,7 @@
     - \+ 2D Mouse: select patch, turtle, link; drag turtles.
     - \+ Plots: NL style dynamic time-line/histograms.
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
+    - Web worker option. API?
     - UI/Control Parameters (dat.gui-like OK)
     - Order Parameters: model output; parameter sweeps; raster/vector data
     - 2D Labels: Separate text layer(s)?
