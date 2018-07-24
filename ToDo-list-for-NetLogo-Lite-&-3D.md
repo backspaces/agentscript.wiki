@@ -3,6 +3,7 @@
     - \+ Separate models/ FooModel.js from foo.js.
     - \+ 2D Mouse: select patch, turtle, link; drag turtles.
     - \+ Plots: NL style dynamic time-line/histograms.
+    - \+ Convert AS0 models to AS
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
     - Web worker option. API?
     - UI/Control Parameters (dat.gui-like OK)
