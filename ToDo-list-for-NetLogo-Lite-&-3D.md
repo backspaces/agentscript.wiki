@@ -11,7 +11,7 @@
     - 2D Labels: Separate text layer(s)?
     - Refactor util.js
     - Documentation
-    - Lots more models
+    - \+ Lots more models
 - 3D: update core for "enough" 3D. Roughly this 3 step plan.
       See: https://ccl.northwestern.edu/netlogo/docs/3d.html
     - Step 1: Simple Z
