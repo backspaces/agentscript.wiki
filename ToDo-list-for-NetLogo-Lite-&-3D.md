@@ -9,7 +9,7 @@
     - UI/Control Parameters (dat.gui-like OK)
     - Order Parameters: model output; parameter sweeps; raster/vector data
     - 2D Labels: Separate text layer(s)?
-    - Refactor util.js
+    - Refactor util.js & modelIO.js
     - Documentation
     - \+ Lots more models
 - 3D: update core for "enough" 3D. Roughly this 3 step plan.
