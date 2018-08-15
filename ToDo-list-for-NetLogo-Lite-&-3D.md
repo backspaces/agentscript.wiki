@@ -6,7 +6,7 @@
     - \+ Convert AS0 models to AS
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
     - \+ View & Web worker option. API?
-    - UI/Control Parameters (dat.gui-like OK)
+    - \+ UI/Control Parameters (dat.gui-like OK)
     - Order Parameters: model output; parameter sweeps; raster/vector data
     - 2D Labels: Separate text layer(s)?
     - Refactor util.js & modelIO.js
