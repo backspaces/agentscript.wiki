@@ -4,7 +4,7 @@
     - \+ Plots: NL style dynamic time-line/histograms.
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
     - \+ View & Web worker option. API?
-    - \+ UI/Control Parameters (dat.gui controller done)
+    - Control Parameters
     - Order Parameters: model output; parameter sweeps; raster/vector data
     - 2D Labels: Separate text layer(s)?
     - Refactor util.js & modelIO.js
@@ -12,6 +12,7 @@
     - \+ Lots more models (AS0 ports done)
     - Done:
       - 2D Mouse: select patch, turtle, link; drag turtles. 3D below.
+      - UI Controller, dat.gui
 - 3D: update core for "enough" 3D. Roughly this 3 step plan.
       See: https://ccl.northwestern.edu/netlogo/docs/3d.html
     - Step 1: Simple Z
