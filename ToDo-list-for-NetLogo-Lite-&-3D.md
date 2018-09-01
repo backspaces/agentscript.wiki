@@ -1,17 +1,18 @@
 - NL-Lite: asap, roughly AS0->AS2. 2D canvas, D3, Three Ortho all would be fine for 2D View.<br/>
   Currently using Three Ortho, but could easily change to canvas2d or D3. "+" indicates some work done.
     - \+ Separate models/ FooModel.js from foo.js.
-    - \+ 2D Mouse: select patch, turtle, link; drag turtles.
+    - Mouse:
+      - Done: 2D Mouse: select patch, turtle, link; drag turtles.
+      - 3D Mouse: select only, keys for navigation
     - \+ Plots: NL style dynamic time-line/histograms.
-    - \+ Convert AS0 models to AS
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
     - \+ View & Web worker option. API?
-    - \+ UI/Control Parameters (dat.gui-like OK)
+    - \+ UI/Control Parameters (dat.gui controller done)
     - Order Parameters: model output; parameter sweeps; raster/vector data
     - 2D Labels: Separate text layer(s)?
     - Refactor util.js & modelIO.js
     - Documentation
-    - \+ Lots more models
+    - \+ Lots more models (AS0 ports done)
 - 3D: update core for "enough" 3D. Roughly this 3 step plan.
       See: https://ccl.northwestern.edu/netlogo/docs/3d.html
     - Step 1: Simple Z
