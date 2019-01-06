@@ -8,6 +8,7 @@
     - Order Parameters: model output; parameter sweeps; raster/vector data
     - 2D Labels: Separate text layer(s)?
     - Refactor util.js & modelIO.js
+    - AgentKit refactor: mono-repo or multi-repo or ??
     - Documentation
     - \+ Lots more models (AS0 ports done)
     - Done:
