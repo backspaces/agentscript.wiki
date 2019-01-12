@@ -5,7 +5,7 @@
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
     - Refactor util.js & modelIO.js
     - \+ View & Web worker option. API?
-    - Models: Convert rest of agentscript/as-app3d to Foo.js agentscript/models
+    - Models: Convert rest of agentscript/as-app3d to Foo.js
         - ants, buttons, controller, diffuse, droplets, exit(1), linktravel, mouse, wallfollower
     - 2D Labels: Separate text layer(s)?
     - Control Parameters
