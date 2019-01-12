@@ -3,11 +3,11 @@
     - \+ Separate models/ FooModel.js from foo.js.
     - \+ Plots: NL style dynamic time-line/histograms.
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
+    - Refactor util.js & modelIO.js
     - \+ View & Web worker option. API?
+    - 2D Labels: Separate text layer(s)?
     - Control Parameters
     - Order Parameters: model output; parameter sweeps; raster/vector data
-    - 2D Labels: Separate text layer(s)?
-    - Refactor util.js & modelIO.js
     - AgentKit refactor: mono-repo or multi-repo or ??
     - Documentation
     - \+ Lots more models (AS0 ports done)
