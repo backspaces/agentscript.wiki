@@ -10,6 +10,7 @@
     - 2D Labels: Separate text layer(s)?
     - Control Parameters
     - Order Parameters: model output; parameter sweeps; raster/vector data
+    - ask(): help with mutations during iteration: adjust loop & give warnings
     - AgentKit refactor: mono-repo or multi-repo or ??
     - Documentation
     - \+ Lots more models (AS0 ports done)
