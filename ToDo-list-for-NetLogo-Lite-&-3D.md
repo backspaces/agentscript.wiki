@@ -6,7 +6,7 @@
     - Refactor util.js & modelIO.js
     - \+ View & Web worker option. API?
     - Models: Convert rest of agentscript/as-app3d to Foo.js
-        - ants, buttons, controller, diffuse, droplets, exit(1), linktravel, mouse, wallfollower
+        - buttons, controller, diffuse, droplets, exit(1), linktravel, mouse, wallfollower
     - 2D Labels: Separate text layer(s)?
     - Control Parameters
     - Order Parameters: model output; parameter sweeps; raster/vector data
