@@ -3,14 +3,16 @@
     - \+ Separate models/ FooModel.js from foo.js.
     - \+ Plots: NL style dynamic time-line/histograms.
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
-    - Refactor util.js & modelIO.js
+    - \+ Refactor util.js 
+    - Merge modelIO.js into util?
     - \+ View & Web worker option. API?
-    - Models: Convert rest of agentscript/as-app3d to Foo.js
-        - buttons, controller, diffuse, droplets, exit, linktravel, mouse, wallfollower
+    - Models: Convert rest of agentscript/as-app3d to models/Foo.js
+        - Done: buttons, diffuse, droplets, exit, linktravel, mouse, wallfollower
+        - Has to be outside of agentscript; TwoView or separate: controller, 
     - 2D Labels: Separate text layer(s)?
     - Control Parameters
     - Order Parameters: model output; parameter sweeps; raster/vector data
-    - ask(): help with mutations during iteration: adjust loop & give warnings
+    - \+ ask(): help with mutations during iteration: adjust loop & give warnings
     - AgentKit refactor: mono-repo or multi-repo or ??
     - Documentation
     - \+ Lots more models (AS0 ports done)
