@@ -6,9 +6,10 @@
     - \+ Refactor util.js 
     - Merge modelIO.js into util?
     - \+ View & Web worker option. API?
-    - Models: Convert rest of agentscript/as-app3d to models/Foo.js
+    - \+ Models: Convert rest of agentscript/as-app3d to models/Foo.js
         - Done: buttons, diffuse, droplets, exit, linktravel, mouse, wallfollower
-        - Has to be outside of agentscript; TwoView or separate: controller, 
+        - Use these in TwoView and/or ThreeView
+        - Use controller: animator, dat.gui, REST, ...
     - 2D Labels: Separate text layer(s)?
     - Control Parameters
     - Order Parameters: model output; parameter sweeps; raster/vector data
