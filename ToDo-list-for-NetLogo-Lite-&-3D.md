@@ -7,8 +7,8 @@
     - Merge modelIO.js into util?
     - \+ View & Web worker option. API?
     - \+ Models: Convert rest of agentscript/as-app3d to models/Foo.js
-        - Done: buttons, diffuse, droplets, exit, linktravel, mouse, wallfollower
-        - Use these in TwoView and/or ThreeView
+        - \+ Done: buttons, diffuse, droplets, exit, linktravel, mouse, wallfollower
+        - \+ Use these in TwoView and/or ThreeView
         - Use controller: animator, dat.gui, REST, ...
     - 2D Labels: Separate text layer(s)?
     - Control Parameters
