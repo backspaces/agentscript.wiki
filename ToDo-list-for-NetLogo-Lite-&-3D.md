@@ -3,7 +3,9 @@
     - \+ Separate models/ FooModel.js from foo.js.
     - \+ Plots: NL style dynamic time-line/histograms.
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
-    - \+ Refactor util.js 
+    - \+ Refactor util.js
+        - => canvas, debug, types, math, async, objects, oofa, dom
+        - Refactor into a worker safe util (remove canvas, dom, ..?)
     - Merge modelIO.js into util?
     - \+ View & Web worker option. API?
     - \+ Models: Convert rest of agentscript/as-app3d to models/Foo.js
