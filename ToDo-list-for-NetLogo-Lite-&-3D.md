@@ -20,7 +20,7 @@
       - Merge modelIO.js into util.
       - Refactor util.js, rollup
         - => canvas, debug, types, math, async, objects, oofa, dom, modelIO
-        - Refactor into a worker safe util (remove canvas, dom, ..?)
+        - Worker safe: async/canvas now have imageBitMap/blob support for use in workers
       - ask(): help with mutations during iteration: adjust loop & give warnings
 
 - 3D: update core for "enough" 3D. Roughly this 3 step plan.
