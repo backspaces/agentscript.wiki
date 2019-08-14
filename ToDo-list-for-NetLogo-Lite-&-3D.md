@@ -1,12 +1,7 @@
 - NL-Lite: asap, roughly AS0->AS2. 2D canvas, D3, Three Ortho all would be fine for 2D View.<br/>
   Currently using Three Ortho, but could easily change to canvas2d or D3. "+" indicates some work done.
-    - \+ Separate models/ FooModel.js from foo.js.
-    - \+ Plots: NL style dynamic time-line/histograms.
+    - \+ Plots: NL style dynamic time-line/histograms. (Observable/Vega done)
     - 2D Drawing layer w/ pen up/down, stamp, import/export drawing
-    - \+ Refactor util.js
-        - => canvas, debug, types, math, async, objects, oofa, dom
-        - Refactor into a worker safe util (remove canvas, dom, ..?)
-    - \+ Merge modelIO.js into util.
     - \+ View & Web worker option. API?
     - \+ Models: Convert rest of agentscript/as-app3d to models/Foo.js
         - \+ Done: buttons, diffuse, droplets, exit, linktravel, mouse, wallfollower
@@ -15,13 +10,19 @@
     - 2D Labels: Separate text layer(s)?
     - Control Parameters
     - Order Parameters: model output; parameter sweeps; raster/vector data
-    - \+ ask(): help with mutations during iteration: adjust loop & give warnings
     - AgentKit refactor: mono-repo or multi-repo or ??
     - Documentation
     - \+ Lots more models (AS0 ports done)
     - Done:
       - 2D Mouse: select patch, turtle, link; drag turtles. 3D below.
       - UI Controller, dat.gui
+      - Separate models/ FooModel.js from foo.js.
+      - Merge modelIO.js into util.
+      - Refactor util.js, rollup
+        - => canvas, debug, types, math, async, objects, oofa, dom, modelIO
+        - Refactor into a worker safe util (remove canvas, dom, ..?)
+      - ask(): help with mutations during iteration: adjust loop & give warnings
+
 - 3D: update core for "enough" 3D. Roughly this 3 step plan.
       See: https://ccl.northwestern.edu/netlogo/docs/3d.html
     - Step 1: Simple Z
