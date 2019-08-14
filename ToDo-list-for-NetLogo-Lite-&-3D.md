@@ -6,7 +6,7 @@
     - \+ Refactor util.js
         - => canvas, debug, types, math, async, objects, oofa, dom
         - Refactor into a worker safe util (remove canvas, dom, ..?)
-    - Merge modelIO.js into util?
+    - \+ Merge modelIO.js into util.
     - \+ View & Web worker option. API?
     - \+ Models: Convert rest of agentscript/as-app3d to models/Foo.js
         - \+ Done: buttons, diffuse, droplets, exit, linktravel, mouse, wallfollower
